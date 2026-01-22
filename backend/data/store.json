@@ -181,6 +181,23 @@
         "produit_Remise (%).png",
         "produit_Satisfaction Client.png"
       ]
+    },
+    "494b3e10-ef2f-4947-886f-4a18f70c1ce9": {
+      "created_at": "2026-01-22T14:32:01.649062Z",
+      "admin": "admin",
+      "upload_path": "C:\\Users\\pamin\\OneDrive\\Bureau\\miniprojet\\backend\\data\\uploads\\79a95aea-ab48-4a8b-b464-05c43d2cf047_excel_test_miniprojet (1).xlsx",
+      "diagrams": [
+        "mois_Total Vente.png",
+        "mois_Vente Nette.png",
+        "mois_Prix Unitaire.png",
+        "mois_Remise (%).png",
+        "mois_Satisfaction Client.png",
+        "produit_Total Vente.png",
+        "produit_Vente Nette.png",
+        "produit_Prix Unitaire.png",
+        "produit_Remise (%).png",
+        "produit_Satisfaction Client.png"
+      ]
     }
   }
 }
