@@ -1,0 +1,11 @@
+.loginWrap {
+  max-width: 420px;
+  margin: 60px auto;
+}
+
+.loginCard {
+  background: #fff;
+  border-radius: 16px;
+  padding: 18px;
+  border: 1px solid #eaeaea;
+}

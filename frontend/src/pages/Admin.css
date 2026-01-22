@@ -1,0 +1,34 @@
+.adminWrap {
+  max-width: 900px;
+  margin: 40px auto;
+  padding: 0 16px;
+}
+
+.adminTop {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 16px;
+}
+
+.adminCard {
+  display: grid;
+  gap: 12px;
+}
+
+.adminShareBox {
+  display: grid;
+  gap: 10px;
+}
+
+.mono {
+  font-family:
+    ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono",
+    monospace;
+}
+
+.btnDark {
+  margin-left: 10px;
+  background: #111;
+}

@@ -1,0 +1,186 @@
+{
+  "users": [
+    {
+      "username": "admin",
+      "password": "admin123",
+      "role": "admin"
+    },
+    {
+      "username": "manager",
+      "password": "manager123",
+      "role": "manager"
+    }
+  ],
+  "shares": {
+    "32784f17-55db-4cab-a46f-941308c47c4c": {
+      "created_at": "2026-01-22T13:34:15.785118Z",
+      "admin": "admin",
+      "upload_path": "C:\\Users\\pamin\\OneDrive\\Bureau\\miniprojet\\backend\\data\\uploads\\a2f21572-68a1-4c77-931c-aa27f2abab5b_excel_test_miniprojet (1).xlsx",
+      "diagrams": [
+        "mois_Total Vente.png",
+        "mois_Vente Nette.png",
+        "mois_Prix Unitaire.png",
+        "mois_Remise (%).png",
+        "mois_Satisfaction Client.png",
+        "produit_Total Vente.png",
+        "produit_Vente Nette.png",
+        "produit_Prix Unitaire.png",
+        "produit_Remise (%).png",
+        "produit_Satisfaction Client.png"
+      ]
+    },
+    "95fd0d66-c72a-46d5-8791-9958039cc29e": {
+      "created_at": "2026-01-22T13:39:53.333823Z",
+      "admin": "admin",
+      "upload_path": "C:\\Users\\pamin\\OneDrive\\Bureau\\miniprojet\\backend\\data\\uploads\\c6ce4a7d-8546-48bc-90e5-c045be2cdffe_excel_test_miniprojet (1).xlsx",
+      "diagrams": [
+        "mois_Total Vente.png",
+        "mois_Vente Nette.png",
+        "mois_Prix Unitaire.png",
+        "mois_Remise (%).png",
+        "mois_Satisfaction Client.png",
+        "produit_Total Vente.png",
+        "produit_Vente Nette.png",
+        "produit_Prix Unitaire.png",
+        "produit_Remise (%).png",
+        "produit_Satisfaction Client.png"
+      ]
+    },
+    "0d4e5121-be82-43d9-ab0e-821f082bb1e2": {
+      "created_at": "2026-01-22T13:39:54.565496Z",
+      "admin": "admin",
+      "upload_path": "C:\\Users\\pamin\\OneDrive\\Bureau\\miniprojet\\backend\\data\\uploads\\b1549e43-4c51-460a-a719-020a37e52114_excel_test_miniprojet (1).xlsx",
+      "diagrams": [
+        "mois_Total Vente.png",
+        "mois_Vente Nette.png",
+        "mois_Prix Unitaire.png",
+        "mois_Remise (%).png",
+        "mois_Satisfaction Client.png",
+        "produit_Total Vente.png",
+        "produit_Vente Nette.png",
+        "produit_Prix Unitaire.png",
+        "produit_Remise (%).png",
+        "produit_Satisfaction Client.png"
+      ]
+    },
+    "aa6af483-ca84-430f-855f-3116abbaa2a7": {
+      "created_at": "2026-01-22T13:43:51.770913Z",
+      "admin": "admin",
+      "upload_path": "C:\\Users\\pamin\\OneDrive\\Bureau\\miniprojet\\backend\\data\\uploads\\478b7ab9-4ba5-4a3e-b16a-8157c9c71dca_excel_test_miniprojet (1).xlsx",
+      "diagrams": [
+        "mois_Total Vente.png",
+        "mois_Vente Nette.png",
+        "mois_Prix Unitaire.png",
+        "mois_Remise (%).png",
+        "mois_Satisfaction Client.png",
+        "produit_Total Vente.png",
+        "produit_Vente Nette.png",
+        "produit_Prix Unitaire.png",
+        "produit_Remise (%).png",
+        "produit_Satisfaction Client.png"
+      ]
+    },
+    "1d2d04a5-5b67-4b99-9731-fab7d89071ae": {
+      "created_at": "2026-01-22T13:48:42.609019Z",
+      "admin": "admin",
+      "upload_path": "C:\\Users\\pamin\\OneDrive\\Bureau\\miniprojet\\backend\\data\\uploads\\7f96ac80-7b31-43b3-977c-c209db250813_excel_test_miniprojet (1).xlsx",
+      "diagrams": [
+        "mois_Total Vente.png",
+        "mois_Vente Nette.png",
+        "mois_Prix Unitaire.png",
+        "mois_Remise (%).png",
+        "mois_Satisfaction Client.png",
+        "produit_Total Vente.png",
+        "produit_Vente Nette.png",
+        "produit_Prix Unitaire.png",
+        "produit_Remise (%).png",
+        "produit_Satisfaction Client.png"
+      ]
+    },
+    "a59c2d77-e5b6-4788-acd2-f05ebf463ef5": {
+      "created_at": "2026-01-22T13:48:43.852249Z",
+      "admin": "admin",
+      "upload_path": "C:\\Users\\pamin\\OneDrive\\Bureau\\miniprojet\\backend\\data\\uploads\\dcfface4-bd7a-4dbc-8b53-8ca82557ed97_excel_test_miniprojet (1).xlsx",
+      "diagrams": [
+        "mois_Total Vente.png",
+        "mois_Vente Nette.png",
+        "mois_Prix Unitaire.png",
+        "mois_Remise (%).png",
+        "mois_Satisfaction Client.png",
+        "produit_Total Vente.png",
+        "produit_Vente Nette.png",
+        "produit_Prix Unitaire.png",
+        "produit_Remise (%).png",
+        "produit_Satisfaction Client.png"
+      ]
+    },
+    "f25d88b5-2d9a-40e5-83be-6bcbda0af71f": {
+      "created_at": "2026-01-22T13:50:50.770965Z",
+      "admin": "admin",
+      "upload_path": "C:\\Users\\pamin\\OneDrive\\Bureau\\miniprojet\\backend\\data\\uploads\\cb791631-e8c4-415a-a3e3-972a34847af3_excel_test_miniprojet (1).xlsx",
+      "diagrams": [
+        "mois_Total Vente.png",
+        "mois_Vente Nette.png",
+        "mois_Prix Unitaire.png",
+        "mois_Remise (%).png",
+        "mois_Satisfaction Client.png",
+        "produit_Total Vente.png",
+        "produit_Vente Nette.png",
+        "produit_Prix Unitaire.png",
+        "produit_Remise (%).png",
+        "produit_Satisfaction Client.png"
+      ]
+    },
+    "8c899a30-e6e8-484d-baed-fa2fc2a43d1b": {
+      "created_at": "2026-01-22T13:50:52.681509Z",
+      "admin": "admin",
+      "upload_path": "C:\\Users\\pamin\\OneDrive\\Bureau\\miniprojet\\backend\\data\\uploads\\6887f356-f0cc-4f70-93f4-d61a7a51ed2b_excel_test_miniprojet (1).xlsx",
+      "diagrams": [
+        "mois_Total Vente.png",
+        "mois_Vente Nette.png",
+        "mois_Prix Unitaire.png",
+        "mois_Remise (%).png",
+        "mois_Satisfaction Client.png",
+        "produit_Total Vente.png",
+        "produit_Vente Nette.png",
+        "produit_Prix Unitaire.png",
+        "produit_Remise (%).png",
+        "produit_Satisfaction Client.png"
+      ]
+    },
+    "2b26ee04-46ba-47b5-a9bb-3ff5ec7c28d7": {
+      "created_at": "2026-01-22T14:17:56.441560Z",
+      "admin": "admin",
+      "upload_path": "C:\\Users\\pamin\\OneDrive\\Bureau\\miniprojet\\backend\\data\\uploads\\471a77f2-2f2a-4fd0-8a99-5a0c0edbe29b_excel_test_miniprojet (1).xlsx",
+      "diagrams": [
+        "mois_Total Vente.png",
+        "mois_Vente Nette.png",
+        "mois_Prix Unitaire.png",
+        "mois_Remise (%).png",
+        "mois_Satisfaction Client.png",
+        "produit_Total Vente.png",
+        "produit_Vente Nette.png",
+        "produit_Prix Unitaire.png",
+        "produit_Remise (%).png",
+        "produit_Satisfaction Client.png"
+      ]
+    },
+    "da6098b4-92ba-4c72-8a40-f754c5d0937f": {
+      "created_at": "2026-01-22T14:17:57.254743Z",
+      "admin": "admin",
+      "upload_path": "C:\\Users\\pamin\\OneDrive\\Bureau\\miniprojet\\backend\\data\\uploads\\8ee4a9be-9ac6-41da-8a40-b4654cdaba65_excel_test_miniprojet (1).xlsx",
+      "diagrams": [
+        "mois_Total Vente.png",
+        "mois_Vente Nette.png",
+        "mois_Prix Unitaire.png",
+        "mois_Remise (%).png",
+        "mois_Satisfaction Client.png",
+        "produit_Total Vente.png",
+        "produit_Vente Nette.png",
+        "produit_Prix Unitaire.png",
+        "produit_Remise (%).png",
+        "produit_Satisfaction Client.png"
+      ]
+    }
+  }
+}
